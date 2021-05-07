@@ -1,5 +1,5 @@
 
-### BaseURL: 
+### BaseURL: https://52.78.68.188
 
 **홈 탭** 
 | Method | 기능 | URL  |
