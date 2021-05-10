@@ -4,44 +4,45 @@
 **홈 탭** 
 | Method | 기능 | URL  |
 | ----- |  ---- | ---- |
-| GET | 트렌딩 게임 조회하기 | |
-| GET | 오늘의 추천 테마 전체 조회 | |
-| GET | 오늘의 추천 테마 상세 조회 | |
-| POST | 보드게임 검색하기 | |
-| GET | 보드게임 검색 결과 조회 | |
-| GET | 인기 검색어 조회 (트렌딩 게임 조회하기 동일) | |
-| POST | 보드게임 추가하기 | |
-| POST | 보드게임 저장하기 | |
-| DELETE | 보드게임 저장 취소하기 | |
+| GET | 트렌딩 게임 조회하기 | /game/trending |
+| GET | 오늘의 추천 테마 전체 조회 | /theme|
+| GET | 오늘의 추천 테마 상세 조회 | /theme/:themeIdx|
+| POST | 보드게임 검색하기 | /game/search |
+| GET | 보드게임 검색 결과 조회 | /game/search |
+| GET | 인기 검색어 조회 (트렌딩 게임 조회하기 동일) | /game/trending |
+| POST | 보드게임 추가하기 | /game/add|
+| POST | 보드게임 저장하기 | /game/save/:gameIdx|
+| DELETE | 보드게임 저장 취소하기 | /game/save/:gameIdx|
 
 <br/>
 
 **모아보기 탭** 
 | Method | 기능 | URL  |
 | ----- |  ---- | ---- |
-| GET | 전체 보드게임 조회하기 | |
-| GET | 조건에 맞는 보드게임 조회하기 | |
-| GET | 보드게임 상세 조회 | |
-| POST | 보드게임 후기 남기기 | |
-| GET | 보드게임 후기 조회 | |
-| GET | 선택한 보드게임과 비슷한 보드게임 조회 | |
+| GET | 전체 보드게임 조회하기 | /game |
+| GET | 조건에 맞는 보드게임 조회하기 | /game/filter |
+| GET | 보드게임 상세 조회 | /game/:gameIdx|
+| POST | 보드게임 후기 남기기 | /game/review/:gameIdx|
+| GET | 보드게임 후기 조회 | /game/review/:gameIdx |
+| GET | 선택한 보드게임과 비슷한 보드게임 조회 | /game/similar|
 
 <br/>
 
 **마이페이지 탭** 
 | Method | 기능 | URL  |
 | ----- |  ---- | ---- |
-| GET | 회원 정보 조회 | |
-| GET |  내가 저장한 보드게임 조회 | |
-| GET | 내가 플레이한 보드게임 조회 | |
-| GET | 회원 등급 조회 | |
+| GET | 회원 정보 조회 | /user |
+| PUT | 회원 정보 수정 | /user|
+| GET | 내가 저장한 보드게임 조회 | /user/saved|
+| GET | 내가 플레이한 보드게임 조회 | /user/played|
+
 <br/>
 
 **로그인/회원가입**
 | Method | 기능 | URL  |
 | ----- |  ---- | ---- |
-| POST | 카카오/애플 로그인, 회원가입 | |
-| POST | 닉네임 입력 | |
+| POST | 카카오/애플 로그인, 회원가입 | /user/login|
+| POST | 닉네임 입력 | /user/nickName|
 
 
 
