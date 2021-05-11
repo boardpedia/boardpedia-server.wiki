@@ -4,7 +4,7 @@
 **홈 탭** 
 | Method | 기능 | URL  |
 | ----- |  ---- | ---- |
-| GET | 트렌딩 게임 조회하기 | /game/trending |
+| GET | [트렌딩 게임 조회하기](https://github.com/boardpedia/boardpedia-server/wiki/%5B%ED%99%88%5D-%ED%8A%B8%EB%A0%8C%EB%94%A9-%EA%B2%8C%EC%9E%84-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0) | /game/trending |
 | GET | 오늘의 추천 테마 전체 조회 | /theme|
 | GET | 오늘의 추천 테마 상세 조회 | /theme/:themeIdx|
 | POST | 보드게임 검색하기 | /game/search |
