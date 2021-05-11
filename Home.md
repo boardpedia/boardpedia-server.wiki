@@ -33,8 +33,8 @@
 | ----- |  ---- | ---- |
 | GET | 회원 정보 조회 | /user |
 | PUT | 회원 정보 수정 | /user|
-| GET | 내가 저장한 보드게임 조회 | /user/saved|
-| GET | 내가 플레이한 보드게임 조회 | /user/played|
+| GET | 내가 저장한 보드게임 조회 | /game/saved|
+| GET | 내가 플레이한 보드게임 조회 | /game/played|
 
 <br/>
 
