@@ -7,8 +7,7 @@
 | GET | [트렌딩 게임 조회하기](https://github.com/boardpedia/boardpedia-server/wiki/%5B%ED%99%88%5D-%ED%8A%B8%EB%A0%8C%EB%94%A9-%EA%B2%8C%EC%9E%84-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0) | /game/trending |
 | GET | 오늘의 추천 테마 전체 조회 | /theme|
 | GET | 오늘의 추천 테마 상세 조회 | /theme/:themeIdx|
-| POST | 보드게임 검색하기 | /game/search |
-| GET | 보드게임 검색 결과 조회 | /game/search |
+| POST | 보드게임 검색 및 결과 조회 | /game/search |
 | GET | [인기 검색어 조회 (트렌딩 게임 조회하기 동일)](https://github.com/boardpedia/boardpedia-server/wiki/%5B%ED%99%88%5D-%ED%8A%B8%EB%A0%8C%EB%94%A9-%EA%B2%8C%EC%9E%84-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0) | /game/trending |
 | POST | 보드게임 추가하기 | /game/add|
 | POST | [보드게임 저장하기](https://github.com/boardpedia/boardpedia-server/wiki/%5B%ED%99%88%5D-%EB%B3%B4%EB%93%9C%EA%B2%8C%EC%9E%84-%EC%A0%80%EC%9E%A5%ED%95%98%EA%B8%B0) | /game/save|
