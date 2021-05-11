@@ -22,7 +22,7 @@
 | GET | 전체 보드게임 조회하기 | /game |
 | GET | 조건에 맞는 보드게임 조회하기 | /game/filter |
 | GET | 보드게임 상세 조회 | /game/:gameIdx|
-| POST | 보드게임 후기 남기기 | /game/review/:gameIdx|
+| POST | 보드게임 후기 남기기 | /game/review|
 | GET | 보드게임 후기 조회 | /game/review/:gameIdx |
 | GET | 선택한 보드게임과 비슷한 보드게임 조회 | /game/similar|
 
