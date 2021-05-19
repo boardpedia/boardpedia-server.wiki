@@ -40,7 +40,7 @@
 **로그인/회원가입**
 | Method | 기능 | URL  |
 | ----- |  ---- | ---- |
-| POST | 카카오/애플 로그인, 회원가입 | /user/login|
+| POST | [카카오/애플 로그인, 회원가입](https://github.com/boardpedia/boardpedia-server/wiki/%5B%EB%A1%9C%EA%B7%B8%EC%9D%B8%5D-%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-(Kakao,-Apple)) | /user/login|
 | POST | 닉네임 입력 | /user/nickName|
 
 
