@@ -20,7 +20,7 @@
 | ----- |  ---- | ---- |
 | GET | [전체 보드게임 조회하기](https://github.com/boardpedia/boardpedia-server/wiki/%5B%EB%AA%A8%EC%95%84%EB%B3%B4%EA%B8%B0%5D-%EB%B3%B4%EB%93%9C%EA%B2%8C%EC%9E%84-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C) | /game/:pageIdx |
 | POST | 조건에 맞는 보드게임 조회하기 | /game/filter |
-| GET | [보드게임 상세 조회](https://github.com/boardpedia/boardpedia-server/wiki/%5B%EB%AA%A8%EC%95%84%EB%B3%B4%EA%B8%B0%5D-%EB%B3%B4%EB%93%9C%EA%B2%8C%EC%9E%84-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C) | /game/:gameIdx|
+| GET | [보드게임 상세 조회](https://github.com/boardpedia/boardpedia-server/wiki/%5B%EB%AA%A8%EC%95%84%EB%B3%B4%EA%B8%B0%5D-%EB%B3%B4%EB%93%9C%EA%B2%8C%EC%9E%84-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C) | /game/detail/:gameIdx|
 | POST | 보드게임 후기 남기기 | /game/review|
 | GET | 보드게임 후기 조회 | /game/review/:gameIdx |
 | GET | 선택한 보드게임과 비슷한 보드게임 조회 | /game/similar|
