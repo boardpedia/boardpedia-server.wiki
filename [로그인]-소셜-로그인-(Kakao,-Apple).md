@@ -16,11 +16,13 @@
 
 ```JSON
 {
-    "snsId":"39048634",
-    "provider":"kakao"
+    "snsId": "019238492",
+    "provider":"kakao",
+    "nickName": "보드진심녀"
 }
 ```
-**provider에는 kakao, apple 을 넣어주세요**
+** provider에는 kakao, apple 을 넣어주세요**
+** 닉네임 입력창에서 넘어가는 단계에서 해당 API 호출합니다!! **
 
 ***
 
