@@ -31,9 +31,9 @@
 | Method | 기능 | URL  |
 | ----- |  ---- | ---- |
 | GET | [회원 정보 조회](https://github.com/boardpedia/boardpedia-server/wiki/%5B%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80%5D-%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C) | /user |
-| PUT | 회원 닉네임 수정 | /user|
+| PUT | [회원 닉네임 수정](https://github.com/boardpedia/boardpedia-server/wiki/%5B%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80%5D-%ED%9A%8C%EC%9B%90-%EC%9C%A0%EC%A0%80%EB%84%A4%EC%9E%84-%EC%88%98%EC%A0%95) | /user|
 | DELETE | 회원 탈퇴 | /user|
-| GET | [내가 저장한 보드게임 조회](https://github.com/boardpedia/boardpedia-server/wiki/%5B%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80%5D-%EB%82%B4%EA%B0%80-%EC%A0%80%EC%9E%A5%ED%95%9C-%EB%B3%B4%EB%93%9C%EA%B2%8C%EC%9E%84-%EC%A1%B0%ED%9A%8C) | /game/saved|
+| GET | [내가 저장한 보드게임 조회](https://github.com/boardpedia/boardpedia-server/wiki/%5B%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80%5D-%EB%82%B4%EA%B0%80-%EC%A0%80%EC%9E%A5%ED%95%9C-%EB%B3%B4%EB%93%9C%EA%B2%8C%EC%9E%84-%EC%A1%B0%ED%9A%8C) | /user/saved|
 | GET | [내가 작성한 후기 조회](https://github.com/boardpedia/boardpedia-server/wiki/%5B%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80%5D-%EB%82%B4%EA%B0%80-%ED%94%8C%EB%A0%88%EC%9D%B4%ED%95%9C-%EB%B3%B4%EB%93%9C%EA%B2%8C%EC%9E%84-%EC%A1%B0%ED%9A%8C) | /user/played|
 
 <br/>
@@ -42,7 +42,7 @@
 | Method | 기능 | URL  |
 | ----- |  ---- | ---- |
 | POST | [소셜 로그인/회원가입](https://github.com/boardpedia/boardpedia-server/wiki/%5B%EB%A1%9C%EA%B7%B8%EC%9D%B8%5D-%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-(Kakao,-Apple)) | /user/login|
-| PUT | 회원 닉네임 수정 | /user|
+| PUT | [회원 닉네임 수정](https://github.com/boardpedia/boardpedia-server/wiki/%5B%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80%5D-%ED%9A%8C%EC%9B%90-%EC%9C%A0%EC%A0%80%EB%84%A4%EC%9E%84-%EC%88%98%EC%A0%95) | /user|
 
 
 
