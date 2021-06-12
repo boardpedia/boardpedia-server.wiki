@@ -19,7 +19,7 @@
 | Method | 기능 | URL  |
 | ----- |  ---- | ---- |
 | GET | [전체 보드게임 조회하기](https://github.com/boardpedia/boardpedia-server/wiki/%5B%EB%AA%A8%EC%95%84%EB%B3%B4%EA%B8%B0%5D-%EB%B3%B4%EB%93%9C%EA%B2%8C%EC%9E%84-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C) | /game/:pageIdx |
-| POST | [조건에 맞는 보드게임 조회하기](https://github.com/boardpedia/boardpedia-server/wiki/%5B%EB%AA%A8%EC%95%84%EB%B3%B4%EA%B8%B0%5D-%EC%A1%B0%EA%B1%B4%EC%97%90-%EB%A7%9E%EB%8A%94-%EB%B3%B4%EB%93%9C%EA%B2%8C%EC%9E%84-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0) | /game/filter |
+| POST | [조건에 맞는 보드게임 조회하기](https://github.com/boardpedia/boardpedia-server/wiki/%5B%EB%AA%A8%EC%95%84%EB%B3%B4%EA%B8%B0%5D-%EC%A1%B0%EA%B1%B4%EC%97%90-%EB%A7%9E%EB%8A%94-%EB%B3%B4%EB%93%9C%EA%B2%8C%EC%9E%84-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0) | /game/filter/:pageIdx |
 | GET | [보드게임 상세 조회](https://github.com/boardpedia/boardpedia-server/wiki/%5B%EB%AA%A8%EC%95%84%EB%B3%B4%EA%B8%B0%5D-%EB%B3%B4%EB%93%9C%EA%B2%8C%EC%9E%84-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C) | /game/detail/:gameIdx|
 | POST | [보드게임 후기 등록하기](https://github.com/boardpedia/boardpedia-server/wiki/%5B%EB%AA%A8%EC%95%84%EB%B3%B4%EA%B8%B0-%EB%B3%B4%EB%93%9C%EA%B2%8C%EC%9E%84-%ED%9B%84%EA%B8%B0-%EB%93%B1%EB%A1%9D) | /game/review/:gameIdx|
 | GET | [보드게임 후기 조회](https://github.com/boardpedia/boardpedia-server/wiki/%5B%EB%AA%A8%EC%95%84%EB%B3%B4%EA%B8%B0%5D-%EB%B3%B4%EB%93%9C%EA%B2%8C%EC%9E%84-%ED%9B%84%EA%B8%B0-%EC%A1%B0%ED%9A%8C) | /game/review/:gameIdx |
